@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Savitri Online Test Series</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#f3f6fb;color:#17243a}
+header{background:#102d59;color:white;padding:22px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-size:23px;font-weight:bold}
+.logo span{color:#ffc928}
+nav a{color:white;text-decoration:none;margin:0 10px;font-size:14px}
+.hero{background:linear-gradient(120deg,#12376b,#1767a8);color:white;text-align:center;padding:65px 15px}
+.hero h1{font-size:34px;margin-bottom:15px}
+.hero p{font-size:17px;margin-bottom:25px}
+.search{max-width:480px;width:90%;padding:14px;border:0;border-radius:7px;font-size:16px}
+.container{max-width:1150px;margin:auto;padding:35px 18px}
+.heading{text-align:center;margin-bottom:25px}
+.heading h2{font-size:26px;color:#153967}
+.heading p{color:#65748b;margin-top:8px}
+.boards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:white;border-radius:12px;padding:25px 18px;text-align:center;box-shadow:0 3px 15px #102d5912;border:1px solid #e7edf5;transition:.2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 7px 20px #102d5925}
+.icon{font-size:35px;margin-bottom:12px}
+.card h3{font-size:19px;margin-bottom:9px;color:#183b68}
+.card p{font-size:13px;color:#758197;margin-bottom:18px}
+.btn{background:#1767b2;color:white;border:0;padding:11px 22px;border-radius:6px;cursor:pointer;font-weight:bold}
+.btn:hover{background:#10477e}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;margin-top:30px}
+.feature{background:white;padding:22px;border-radius:10px;text-align:center}
+footer{background:#102d59;color:white;text-align:center;padding:25px;margin-top:35px}
+.hidden{display:none}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">SAVITRI <span>ONLINE TEST</span></div>
+ <nav>
+  <a href="#">Home</a>
+  <a href="#exams">Exams</a>
+  <a href="#features">Features</a>
+  <a href="#contact">Contact</a>
+ </nav>
+</header>
+
+<section class="hero">
+ <h1>Welcome to Savitri Online Test Series</h1>
+ <p>घर बैठे दीजिए Real CBT जैसे Online Mock Tests</p>
+ <input class="search" id="search" type="text"
+ placeholder="अपनी परीक्षा खोजें जैसे Railway, SSC..."
+ oninput="searchExams()">
+</section>
+
+<main class="container" id="exams">
+ <div class="heading">
+  <h2>Choose Your Exam</h2>
+  <p>अपनी प्रतियोगी परीक्षा चुनें और तैयारी शुरू करें</p>
+ </div>
+
+ <div class="boards" id="boards">
+
+  <div class="card" data-name="railway">
+   <div class="icon">🚆</div>
+   <h3>RAILWAY</h3>
+   <p>NTPC, Group D, ALP, JE</p>
+   <button class="btn" onclick="selectExam('RAILWAY')">View Tests</button>
+  </div>
+
+  <div class="card" data-name="ssc">
+   <div class="icon">📚</div>
+   <h3>SSC</h3>
+   <p>CGL, CHSL, MTS, GD</p>
+   <button class="btn" onclick="selectExam('SSC')">View Tests</button>
+  </div>
+
+  <div class="card" data-name="banking">
+   <div class="icon">🏦</div>
+   <h3>BANKING</h3>
+   <p>IBPS, SBI, RBI</p>
+   <button class="btn" onclick="selectExam('BANKING')">View Tests</button>
+  </div>
+
+  <div class="card" data-name="upsc">
+   <div class="icon">🏛️</div>
+   <h3>UPSC</h3>
+   <p>Civil Services, CDS, CAPF</p>
+   <button class="btn" onclick="selectExam('UPSC')">View Tests</button>
+  </div>
+
+  <div class="card" data-name="bpsc bihar state exam">
+   <div class="icon">📖</div>
+   <h3>STATE EXAM</h3>
+   <p>BPSC और अन्य राज्य परीक्षाएँ</p>
+   <button class="btn" onclick="selectExam('STATE EXAM')">View Tests</button>
+  </div>
+
+  <div class="card" data-name="police bihar police">
+   <div class="icon">👮</div>
+   <h3>POLICE EXAM</h3>
+   <p>Bihar Police, SSC GD, SI</p>
+   <button class="btn" onclick="selectExam('POLICE EXAM')">View Tests</button>
+  </div>
+
+ </div>
+</main>
+
+<section class="container" id="features">
+ <div class="heading">
+  <h2>Our Features</h2>
+  <p>आपकी परीक्षा की तैयारी के लिए उपयोगी सुविधाएँ</p>
+ </div>
+ <div class="features">
+  <div class="feature">💻<h3>Real CBT Interface</h3><p>Computer Based Exam जैसा अनुभव</p></div>
+  <div class="feature">⏱️<h3>Live Timer</h3><p>समय के अनुसार परीक्षा</p></div>
+  <div class="feature">📊<h3>Instant Result</h3><p>परीक्षा के बाद रिजल्ट</p></div>
+  <div class="feature">🏆<h3>Leaderboard</h3><p>अपनी रैंक देखें</p></div>
+ </div>
+</section>
+
+<footer id="contact">
+ <h3>SAVITRI ONLINE TEST SERIES</h3>
+ <p>Prepare Today, Succeed Tomorrow</p>
+ <p>© 2026 Savitri Online Test Series</p>
+</footer>
+
+<script>
+function searchExams(){
+ const value=document.getElementById('search').value.toLowerCase();
+ document.querySelectorAll('.card').forEach(card=>{
+  card.classList.toggle('hidden',
+   !card.dataset.name.includes(value));
+ });
+}
+
+function selectExam(name){
+ alert(name+" चुना गया है। Online Tests जल्द जोड़े जाएँगे।");
+}
+</script>
+
+</body>
+</html>
